@@ -23,7 +23,7 @@ CryptoFIX provides unified, well-tested implementations of the Financial Informa
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/cryptofix.git
+git clone https://github.com/lkeanfei/crypto_fix.git
 cd cryptofix
 pip install -r requirements.txt
 ```
