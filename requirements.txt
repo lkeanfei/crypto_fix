@@ -1,0 +1,5 @@
+quickfix==1.15.1
+cryptography>=41.0.0
+sortedcontainers>=2.4.0
+pytest>=7.0.0
+# Note: quickfix with SSL support may require quickfix-ssl or compiling from source
